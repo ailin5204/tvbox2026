@@ -116,6 +116,16 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
+    },
+    {
+      "key": "yingtan4k",
+      "name": "影探4K·融合版",
+      "type": 3,
+      "api": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox2026@main/%E5%BD%B1%E6%8E%A24K-%E7%BB%88%E6%9E%81%E8%9E%8D%E5%90%88%E7%89%88.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": ""
     }
   ],
   "warningText": "仅供学习",
